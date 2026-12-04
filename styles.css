@@ -1213,4 +1213,9 @@
 #work .rail-nav.rail-nav-c button{width:46px;height:46px;font-size:1.2rem;}
 @media(max-width:760px){#work .rail-nav.rail-nav-c{display:none !important;}}
 .u190{display:block !important;width:100% !important;height:auto !important;aspect-ratio:1222/780 !important;border-radius:3px !important;background:#fff url(assets/reframe/web-scroll.jpg) center/cover no-repeat !important;}
+
+/* Sparkle mark for non-link pink highlights (reuses the header's star shape) */
+.spark-ic{display:inline-block;width:.62em;height:.62em;margin-left:.18em;vertical-align:.08em;fill:var(--pink);animation:sparktwinkle 1.8s ease-in-out infinite;}
+@keyframes sparktwinkle{0%,100%{opacity:.5;transform:scale(.7) rotate(0deg);}50%{opacity:1;transform:scale(1.15) rotate(15deg);}}
+@media(prefers-reduced-motion:reduce){.spark-ic{animation:none;opacity:1;}}
 .cs .slide.solo .vis.u152 .dev{max-width:min(720px,calc((100vh - 300px) * 1.4));}
