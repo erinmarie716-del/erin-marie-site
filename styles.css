@@ -928,7 +928,7 @@
 .u2{font-style:normal !important;font-size:1.3rem !important;max-width:calc(41ch + 8px) !important;}
 .u3{color:var(--pink) !important;}
 .u4{font-style:normal !important;font-size:1.05rem !important;max-width:calc(50ch + 8px) !important;margin-top:14px !important;}
-.u5{color:var(--pink) !important;font-weight:600 !important;}
+.u5{color:var(--pink) !important;font-weight:600 !important;font-style:normal !important;}
 .u6{font-style:normal !important;font-size:1.05rem !important;max-width:calc(45ch + 8px) !important;margin-top:18px !important;padding-left:16px !important;border-left:3px solid #154C63 !important;line-height:1.5 !important;}
 .u7{margin-top:24px !important;}
 .u8{cursor:default !important;}
