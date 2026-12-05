@@ -146,7 +146,7 @@
   .top .nav a.here{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px;text-decoration-color:var(--pink);}
   .post-head{padding:56px 0 44px;border-bottom:0;position:relative;background:transparent;}
   .post-head .wrap{position:relative;z-index:1;}
-  .post-head .eyebrow{display:block;margin-bottom:18px;}
+  .post-head .eyebrow{display:block;margin-bottom:18px;font-size:.62rem;}
   .post-title{font-size:clamp(2.5rem,6.4vw,4.1rem);color:var(--ink);letter-spacing:-.015em;}
   .post-title .stop{color:var(--pink);}
   .byline{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:22px;color:var(--ink-faint);font-size:.85rem;letter-spacing:.02em;}
@@ -1217,3 +1217,9 @@
 @media(max-width:760px){#work .rail-nav.rail-nav-c{display:none !important;}}
 .u190{display:block !important;width:100% !important;height:auto !important;aspect-ratio:1222/780 !important;border-radius:3px !important;background:#fff url(assets/reframe/web-scroll.jpg) center/cover no-repeat !important;}
 .cs .slide.solo .vis.u152 .dev{max-width:min(720px,calc((100vh - 300px) * 1.4));}
+
+/* Match font size across the "I love / I use / I'm seeking" paragraphs and the header button */
+.post-head .head-main .u2s.u2s,
+.post-head .head-main .u4.u4,
+.post-head .head-main .u6.u6,
+.post-head .head-main .u7.u7{font-size:1.05rem !important;}
