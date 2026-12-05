@@ -1221,5 +1221,8 @@
 /* Match font size across the "I love / I use / I'm seeking" paragraphs and the header button */
 .post-head .head-main .u2s.u2s,
 .post-head .head-main .u4.u4,
-.post-head .head-main .u6.u6,
-.post-head .head-main .u7.u7{font-size:1.05rem !important;}
+.post-head .head-main .u6.u6{font-size:1.05rem !important;}
+
+/* Extra Experience paragraphs: mobile only */
+.mob-exp{display:none;}
+@media(max-width:760px){.mob-exp{display:block;}}
