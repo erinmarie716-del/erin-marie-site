@@ -1233,11 +1233,8 @@
 /* Contact button in header: a touch smaller than the site-wide .btn default */
 .post-head .head-main > .btn.u7{font-size:.82rem;padding:11px 22px;}
 
-/* Desktop only: slightly smaller photo + signature, and nudge the intro-through-button block down */
+/* Desktop only: nudge the intro-through-button block down */
 @media(min-width:761px){
-  .post-head .photo-wrap{width:190px !important;}
-  .post-head .photo-wrap > img:first-of-type{width:190px !important;height:190px !important;}
-  .post-head .photo-wrap::after{width:211px !important;height:211px !important;left:-10.5px !important;top:-10.5px !important;}
   .post-head #about{margin-top:18px;}
 }
 
