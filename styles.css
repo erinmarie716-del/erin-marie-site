@@ -1233,8 +1233,3 @@
 /* Contact button in header: a touch smaller than the site-wide .btn default */
 .post-head .head-main > .btn.u7{font-size:.82rem;padding:11px 22px;}
 
-/* Info card (Tech/Skills): wider card, Tech and Skills side by side so it's shorter */
-@media(min-width:761px){
-  .info-card{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px;}
-  .info-card .ic-links{grid-column:1/-1;}
-}
